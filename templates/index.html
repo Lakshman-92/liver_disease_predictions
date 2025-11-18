@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Liver Disease Prediction</title>
+</head>
+<body>
+    <h2>Liver Disease Prediction</h2>
+
+    <form action="/predict" method="POST">
+        Age: <input type="number" name="age"><br>
+        Gender (1=Male,0=Female): <input type="number" name="gender"><br>
+        Total Bilirubin: <input type="text" name="total_bilirubin"><br>
+        Direct Bilirubin: <input type="text" name="direct_bilirubin"><br>
+        Alkaline Phosphotase: <input type="text" name="alk_phos"><br>
+        Alamine Aminotransferase: <input type="text" name="alanine"><br>
+        Aspartate Aminotransferase: <input type="text" name="aspartate"><br>
+        Total Proteins: <input type="text" name="proteins"><br>
+        Albumin: <input type="text" name="albumin"><br>
+        A/G Ratio: <input type="text" name="ag_ratio"><br><br>
+
+        <button type="submit">Predict</button>
+    </form>
+
+    <h3>{{ prediction_text }}</h3>
+</body>
+</html>
